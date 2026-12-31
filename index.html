@@ -39,7 +39,7 @@
         header {
             background: var(--black);
             color: #fff;
-            padding: 20px 16px 16px;
+            padding: 18px 16px 14px;
             text-align: center;
             border-bottom: 4px solid var(--teal);
             position: sticky;
@@ -49,67 +49,185 @@
         }
 
         header h1 {
-            font-size: 1.4rem;
+            font-size: 1.35rem;
             font-weight: 900;
             letter-spacing: 0.5px;
             text-transform: uppercase;
         }
 
-        header h1 span {
-            color: var(--gold-bright);
-        }
-
-        header p {
-            font-size: 0.78rem;
-            color: #9ca3af;
-            margin-top: 4px;
-        }
+        header h1 span { color: var(--gold-bright); }
+        header p { font-size: 0.76rem; color: #9ca3af; margin-top: 3px; }
 
         .container {
             max-width: 680px;
             margin: 0 auto;
-            padding: 16px;
+            padding: 14px 16px;
         }
 
-        /* Stats card */
+        /* Calendar / Date Switcher */
+        .date-bar {
+            background: var(--card);
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+            padding: 10px 12px;
+            margin-bottom: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+        }
+
+        .date-nav-btn {
+            border: 1px solid var(--border);
+            background: var(--bg);
+            color: var(--black);
+            font-weight: 800;
+            font-size: 1rem;
+            width: 38px;
+            height: 38px;
+            border-radius: 10px;
+            cursor: pointer;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .date-center {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            flex: 1;
+            justify-content: center;
+        }
+
+        .date-center input[type="date"] {
+            border: 1px solid var(--border);
+            background: var(--bg);
+            color: var(--black);
+            font-weight: 800;
+            font-size: 0.9rem;
+            padding: 7px 10px;
+            border-radius: 10px;
+            outline: none;
+            font-family: inherit;
+        }
+
+        .today-btn {
+            border: none;
+            background: var(--gold);
+            color: var(--black);
+            font-weight: 800;
+            font-size: 0.72rem;
+            text-transform: uppercase;
+            padding: 8px 10px;
+            border-radius: 8px;
+            cursor: pointer;
+        }
+
+        /* Daily Summary Box */
+        .day-summary {
+            background: var(--card);
+            border-radius: var(--radius);
+            border: 1px solid var(--border);
+            border-left: 5px solid var(--teal);
+            padding: 12px 14px;
+            margin-bottom: 12px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+        }
+
+        .day-summary-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-bottom: 6px;
+        }
+
+        .day-summary-title {
+            font-size: 0.75rem;
+            font-weight: 800;
+            text-transform: uppercase;
+            color: var(--teal-dark);
+            letter-spacing: 0.4px;
+        }
+
+        .day-summary-count {
+            font-size: 0.75rem;
+            font-weight: 800;
+            background: rgba(0, 180, 216, 0.14);
+            color: var(--teal-dark);
+            padding: 2px 8px;
+            border-radius: 999px;
+        }
+
+        .day-log-item {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 6px 0;
+            border-top: 1px solid #f1f5f9;
+            font-size: 0.84rem;
+        }
+
+        .day-log-name {
+            font-weight: 700;
+            color: var(--black);
+        }
+
+        .day-log-stats {
+            color: var(--muted);
+            font-weight: 600;
+            white-space: nowrap;
+            margin-left: 8px;
+        }
+
+        .del-log {
+            background: none;
+            border: none;
+            color: var(--red);
+            font-weight: 800;
+            cursor: pointer;
+            margin-left: 6px;
+            font-size: 0.9rem;
+        }
+
+        /* Stats bar */
         .stats-bar {
             background: var(--card);
             border-radius: var(--radius);
             border: 1px solid var(--border);
             border-left: 5px solid var(--gold);
-            padding: 14px 16px;
-            margin-bottom: 16px;
+            padding: 12px 14px;
+            margin-bottom: 14px;
             display: flex;
             justify-content: space-between;
             align-items: center;
-            gap: 12px;
-            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.04);
+            gap: 10px;
         }
 
         .stats-label {
-            font-size: 0.7rem;
+            font-size: 0.68rem;
             font-weight: 800;
             text-transform: uppercase;
             color: var(--muted);
-            letter-spacing: 0.4px;
-            margin-bottom: 4px;
+            margin-bottom: 3px;
         }
 
         .stats-bar select {
-            font-size: 0.9rem;
+            font-size: 0.85rem;
             font-weight: 700;
             color: var(--black);
             background: var(--bg);
             border: 1px solid var(--border);
-            border-radius: 10px;
-            padding: 8px 12px;
-            outline: none;
+            border-radius: 8px;
+            padding: 6px 10px;
         }
 
         .stats-value {
-            font-size: 1.25rem;
+            font-size: 1.15rem;
             font-weight: 900;
-            color: var(--teal-dark);
+            color: var(--black);
             text-align: right;
         }
 
@@ -117,23 +235,23 @@
         .mode-switch {
             display: grid;
             grid-template-columns: 1fr 1fr;
-            gap: 10px;
-            margin-bottom: 14px;
+            gap: 8px;
+            margin-bottom: 12px;
             background: #e2e8f0;
-            padding: 5px;
+            padding: 4px;
             border-radius: 14px;
         }
 
         .mode-btn {
             border: none;
             background: transparent;
-            padding: 12px 10px;
+            padding: 11px 10px;
             border-radius: 10px;
-            font-size: 0.92rem;
+            font-size: 0.9rem;
             font-weight: 800;
             color: var(--muted);
             cursor: pointer;
-            transition: all 0.2s ease;
+            transition: all 0.2s;
         }
 
         .mode-btn.active {
@@ -148,33 +266,28 @@
             gap: 8px;
             overflow-x: auto;
             padding-bottom: 6px;
-            margin-bottom: 16px;
+            margin-bottom: 14px;
             scrollbar-width: none;
         }
-
-        .split-tabs::-webkit-scrollbar {
-            display: none;
-        }
+        .split-tabs::-webkit-scrollbar { display: none; }
 
         .split-btn {
             white-space: nowrap;
-            padding: 10px 16px;
+            padding: 9px 15px;
             border-radius: 999px;
             border: 1px solid var(--border);
             background: var(--card);
             color: var(--text);
-            font-size: 0.88rem;
+            font-size: 0.85rem;
             font-weight: 700;
             cursor: pointer;
-            transition: all 0.2s;
-            box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
         }
 
         .split-btn.active {
             background: var(--teal);
             border-color: var(--teal);
-            color: #ffffff;
-            box-shadow: 0 4px 12px rgba(0, 180, 216, 0.35);
+            color: #fff;
+            box-shadow: 0 4px 10px rgba(0, 180, 216, 0.3);
         }
 
         /* Exercise Card */
@@ -182,36 +295,41 @@
             background: var(--card);
             border-radius: var(--radius);
             border: 1px solid var(--border);
-            padding: 16px;
-            margin-bottom: 16px;
-            box-shadow: 0 4px 14px rgba(15, 23, 42, 0.05);
-            position: relative;
-            overflow: hidden;
+            padding: 15px;
+            margin-bottom: 14px;
+            box-shadow: 0 4px 12px rgba(15, 23, 42, 0.05);
         }
 
-        .card.done {
+        .card.done-day {
             border-left: 5px solid var(--green);
         }
 
-        .card-header {
+        .card-main {
             display: flex;
             justify-content: space-between;
             align-items: flex-start;
-            gap: 10px;
-            margin-bottom: 8px;
+            gap: 12px;
+            margin-bottom: 12px;
+        }
+
+        .card-text { flex: 1; }
+
+        .badge-row {
+            display: flex;
+            align-items: center;
+            gap: 6px;
+            flex-wrap: wrap;
+            margin-bottom: 6px;
         }
 
         .badge {
-            display: inline-block;
-            font-size: 0.68rem;
+            font-size: 0.66rem;
             font-weight: 800;
             text-transform: uppercase;
-            padding: 4px 9px;
+            padding: 3px 8px;
             border-radius: 6px;
             background: rgba(0, 180, 216, 0.14);
             color: var(--teal-dark);
-            margin-bottom: 6px;
-            letter-spacing: 0.4px;
         }
 
         .badge.red {
@@ -220,69 +338,52 @@
         }
 
         .count-pill {
-            font-size: 0.72rem;
+            font-size: 0.68rem;
             font-weight: 800;
             background: #fef3c7;
             color: #92400e;
-            padding: 4px 10px;
+            padding: 3px 8px;
             border-radius: 999px;
-            white-space: nowrap;
         }
 
         .ex-title {
-            font-size: 1.08rem;
+            font-size: 1.02rem;
             font-weight: 800;
             color: var(--black);
-            line-height: 1.3;
+            line-height: 1.25;
+            margin-bottom: 5px;
         }
 
         .ex-desc {
-            font-size: 0.88rem;
+            font-size: 0.84rem;
             color: var(--muted);
-            margin: 8px 0 12px;
+            margin-bottom: 6px;
         }
 
-        /* Technique Box */
-        .tech-box {
-            background: #f8fafc;
-            border: 1px solid #e2e8f0;
-            border-radius: 12px;
-            padding: 12px;
-            margin-bottom: 14px;
-            display: flex;
-            justify-content: space-between;
-            align-items: center;
-            gap: 12px;
-        }
-
-        .tech-meta {
-            font-size: 0.82rem;
-            color: var(--text);
-        }
-
-        .tech-meta strong {
-            color: var(--red);
-            display: block;
-            margin-bottom: 2px;
-        }
-
-        .video-btn {
-            display: inline-flex;
-            align-items: center;
-            gap: 6px;
-            background: var(--black);
-            color: #fff;
-            text-decoration: none;
+        .ex-target {
             font-size: 0.78rem;
             font-weight: 700;
-            padding: 9px 12px;
-            border-radius: 10px;
-            white-space: nowrap;
-            flex-shrink: 0;
+            color: var(--red);
         }
 
-        .video-btn span {
-            color: var(--gold-bright);
+        /* Illustration Box (dark badge style like workout cards) */
+        .illus-box {
+            width: 82px;
+            height: 82px;
+            background: #18181b;
+            border: 1.5px solid #27272a;
+            border-radius: 14px;
+            flex-shrink: 0;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            overflow: hidden;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.12);
+        }
+
+        .illus-box svg {
+            width: 72px;
+            height: 72px;
         }
 
         /* Inputs */
@@ -295,21 +396,21 @@
 
         .field label {
             display: block;
-            font-size: 0.68rem;
+            font-size: 0.66rem;
             font-weight: 800;
             text-transform: uppercase;
             color: var(--muted);
-            margin-bottom: 4px;
+            margin-bottom: 3px;
         }
 
         .field input {
             width: 100%;
-            height: 42px;
+            height: 40px;
             border-radius: 10px;
             border: 1.5px solid var(--border);
             background: var(--bg);
             text-align: center;
-            font-size: 0.95rem;
+            font-size: 0.92rem;
             font-weight: 800;
             color: var(--black);
             outline: none;
@@ -321,7 +422,7 @@
         }
 
         .save-btn {
-            height: 42px;
+            height: 40px;
             padding: 0 14px;
             border: none;
             border-radius: 10px;
@@ -330,57 +431,34 @@
             font-size: 0.85rem;
             font-weight: 800;
             cursor: pointer;
-            transition: transform 0.1s;
-        }
-
-        .save-btn:active {
-            transform: scale(0.96);
         }
 
         .last-bar {
-            margin-top: 12px;
-            padding: 9px 12px;
+            margin-top: 10px;
+            padding: 8px 10px;
             border-radius: 10px;
             background: #f1f5f9;
-            font-size: 0.8rem;
+            font-size: 0.78rem;
             color: var(--muted);
             display: flex;
             justify-content: space-between;
             align-items: center;
-            gap: 8px;
+            gap: 6px;
         }
 
-        .last-bar strong {
-            color: var(--black);
-        }
+        .last-bar strong { color: var(--black); }
+        .done-tag { color: var(--green); font-weight: 800; }
 
-        .done-tag {
-            color: var(--green);
-            font-weight: 800;
-            white-space: nowrap;
-        }
-
-        /* Cooldown */
         .cooldown {
             background: #fff5f5;
             border: 2px solid var(--red);
             border-radius: var(--radius);
-            padding: 16px;
-            margin-top: 20px;
+            padding: 14px 16px;
+            margin-top: 18px;
         }
 
-        .cooldown h3 {
-            color: var(--red);
-            font-size: 0.92rem;
-            font-weight: 900;
-            margin-bottom: 6px;
-            text-transform: uppercase;
-        }
-
-        .cooldown p {
-            font-size: 0.86rem;
-            color: #334155;
-        }
+        .cooldown h3 { color: var(--red); font-size: 0.88rem; font-weight: 900; margin-bottom: 4px; text-transform: uppercase; }
+        .cooldown p { font-size: 0.84rem; color: #334155; }
 
         .toast {
             position: fixed;
@@ -389,10 +467,10 @@
             transform: translateX(-50%);
             background: var(--black);
             color: var(--gold-bright);
-            padding: 12px 22px;
+            padding: 11px 20px;
             border-radius: 999px;
             font-weight: 800;
-            font-size: 0.88rem;
+            font-size: 0.86rem;
             box-shadow: 0 8px 24px rgba(0, 0, 0, 0.28);
             display: none;
             z-index: 999;
@@ -403,13 +481,33 @@
 
 <header>
     <h1>FitPro <span>Deník</span></h1>
-    <p>Šetrné k bedrům & sedacímu nervu • Bez bradel a hrazdy</p>
+    <p>Denní záznamy • Šetrné k bedrům & sedacímu nervu</p>
 </header>
 
 <div class="container">
+    <!-- Kalendář / Přepínač dnů -->
+    <div class="date-bar">
+        <button class="date-nav-btn" onclick="changeDay(-1)">‹</button>
+        <div class="date-center">
+            <input type="date" id="datePicker" onchange="selectDate(this.value)">
+            <button class="today-btn" onclick="goToday()">Dnes</button>
+        </div>
+        <button class="date-nav-btn" onclick="changeDay(1)">›</button>
+    </div>
+
+    <!-- Přehled vybraného dne -->
+    <div class="day-summary">
+        <div class="day-summary-header">
+            <span class="day-summary-title" id="daySummaryTitle">Záznam za vybraný den</span>
+            <span class="day-summary-count" id="daySummaryCount">0 cviků</span>
+        </div>
+        <div id="daySummaryList"></div>
+    </div>
+
+    <!-- Přehled za období -->
     <div class="stats-bar">
         <div>
-            <div class="stats-label">Období přehledu</div>
+            <div class="stats-label">Období rotace</div>
             <select id="periodFilter" onchange="render()">
                 <option value="7">Posledních 7 dní (Týden)</option>
                 <option value="30" selected>Posledních 30 dní (Měsíc)</option>
@@ -419,7 +517,7 @@
             </select>
         </div>
         <div>
-            <div class="stats-label" style="text-align:right;">Odjeto cviků</div>
+            <div class="stats-label" style="text-align:right;">Celkem v období</div>
             <div class="stats-value" id="totalCount">0×</div>
         </div>
     </div>
@@ -438,9 +536,93 @@
     </div>
 </div>
 
-<div class="toast" id="toast">✅ Uloženo!</div>
+<div class="toast" id="toast">✅ Uloženo do dnešního dne!</div>
 
 <script>
+// Stylové piktogramové ilustrace postavy (stejný styl jako tréninkové karty)
+function getIllustration(icon) {
+    const icons = {
+        press: `<svg viewBox="0 0 80 80">
+            <rect x="14" y="54" width="52" height="5" rx="2.5" fill="#52525b"/>
+            <line x1="22" y1="59" x2="22" y2="68" stroke="#52525b" stroke-width="3"/>
+            <line x1="58" y1="59" x2="58" y2="68" stroke="#52525b" stroke-width="3"/>
+            <circle cx="24" cy="46" r="6" fill="#fff"/>
+            <rect x="30" y="44" width="26" height="9" rx="4" fill="#fff"/>
+            <rect x="34" y="43" width="12" height="7" rx="3" fill="#e63946"/>
+            <line x1="40" y1="44" x2="40" y2="23" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+            <rect x="31" y="18" width="18" height="6" rx="2" fill="#e63946"/>
+            <path d="M56 36 L56 20 M52 24 L56 20 L60 24" stroke="#e63946" stroke-width="2.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>`,
+        fly: `<svg viewBox="0 0 80 80">
+            <circle cx="40" cy="22" r="6" fill="#fff"/>
+            <path d="M31 32 Q40 29 49 32 L46 54 L34 54 Z" fill="#fff"/>
+            <path d="M34 33 L46 33 L45 42 L35 42 Z" fill="#e63946"/>
+            <path d="M31 33 Q18 35 16 44" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+            <path d="M49 33 Q62 35 64 44" stroke="#fff" stroke-width="4" fill="none" stroke-linecap="round"/>
+            <circle cx="15" cy="46" r="4" fill="#e63946"/>
+            <circle cx="65" cy="46" r="4" fill="#e63946"/>
+            <path d="M22 24 Q40 16 58 24" stroke="#e63946" stroke-width="2.2" fill="none" stroke-dasharray="3 2"/>
+            <line x1="36" y1="54" x2="34" y2="70" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+            <line x1="44" y1="54" x2="46" y2="70" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+        </svg>`,
+        curl: `<svg viewBox="0 0 80 80">
+            <circle cx="38" cy="18" r="6" fill="#fff"/>
+            <rect x="33" y="26" width="10" height="26" rx="5" fill="#fff"/>
+            <path d="M41 29 L46 43 L58 38" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M43 34 L48 41" stroke="#e63946" stroke-width="5" stroke-linecap="round"/>
+            <circle cx="60" cy="37" r="4.5" fill="#e63946"/>
+            <path d="M56 26 A14 14 0 0 1 64 44" stroke="#e63946" stroke-width="2.2" fill="none"/>
+            <line x1="36" y1="52" x2="33" y2="70" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+            <line x1="41" y1="52" x2="44" y2="70" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+        </svg>`,
+        pull: `<svg viewBox="0 0 80 80">
+            <line x1="16" y1="14" x2="64" y2="14" stroke="#e63946" stroke-width="3.5" stroke-linecap="round"/>
+            <circle cx="40" cy="32" r="5.5" fill="#fff"/>
+            <path d="M32 40 L48 40 L44 58 L36 58 Z" fill="#fff"/>
+            <path d="M34 41 L46 41 L43 52 L37 52 Z" fill="#e63946"/>
+            <path d="M32 40 L22 22 L22 14" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+            <path d="M48 40 L58 22 L58 14" stroke="#fff" stroke-width="3.5" fill="none" stroke-linecap="round"/>
+            <path d="M12 24 L12 40 M8 36 L12 40 L16 36" stroke="#e63946" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <rect x="33" y="58" width="14" height="5" rx="2" fill="#52525b"/>
+        </svg>`,
+        row: `<svg viewBox="0 0 80 80">
+            <circle cx="52" cy="22" r="5.5" fill="#fff"/>
+            <path d="M48 30 L34 48" stroke="#fff" stroke-width="8" stroke-linecap="round"/>
+            <path d="M45 34 L38 43" stroke="#e63946" stroke-width="6" stroke-linecap="round"/>
+            <path d="M45 32 L25 42" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+            <line x1="16" y1="42" x2="28" y2="42" stroke="#e63946" stroke-width="4" stroke-linecap="round"/>
+            <path d="M22 52 L36 52 M32 48 L36 52 L32 56" stroke="#e63946" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M34 48 L32 66 M36 48 L44 66" stroke="#fff" stroke-width="4" stroke-linecap="round"/>
+        </svg>`,
+        abs: `<svg viewBox="0 0 80 80">
+            <line x1="12" y1="62" x2="68" y2="62" stroke="#52525b" stroke-width="3" stroke-linecap="round"/>
+            <circle cx="24" cy="38" r="5.5" fill="#fff"/>
+            <path d="M28 44 Q38 56 48 56" stroke="#fff" stroke-width="8" fill="none" stroke-linecap="round"/>
+            <path d="M33 49 Q38 54 44 55" stroke="#e63946" stroke-width="6" fill="none" stroke-linecap="round"/>
+            <path d="M48 56 L58 44 L64 60" stroke="#fff" stroke-width="4.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M28 28 Q36 22 44 30" stroke="#e63946" stroke-width="2.2" fill="none" stroke-linecap="round"/>
+        </svg>`,
+        squat: `<svg viewBox="0 0 80 80">
+            <circle cx="44" cy="18" r="5.5" fill="#fff"/>
+            <path d="M42 25 L32 44" stroke="#fff" stroke-width="7.5" stroke-linecap="round"/>
+            <path d="M32 44 L50 48 L46 66" stroke="#fff" stroke-width="5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M34 45 L47 48" stroke="#e63946" stroke-width="6" stroke-linecap="round"/>
+            <path d="M42 27 L58 32" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+            <path d="M18 32 L18 48 M14 44 L18 48 L22 44" stroke="#e63946" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>`,
+        rdl: `<svg viewBox="0 0 80 80">
+            <circle cx="56" cy="30" r="5.5" fill="#fff"/>
+            <path d="M50 32 L28 36" stroke="#fff" stroke-width="7.5" stroke-linecap="round"/>
+            <path d="M28 36 L34 66" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+            <path d="M29 38 L32 54" stroke="#e63946" stroke-width="6" stroke-linecap="round"/>
+            <line x1="48" y1="34" x2="48" y2="56" stroke="#fff" stroke-width="3.5" stroke-linecap="round"/>
+            <rect x="43" y="54" width="10" height="6" rx="2" fill="#e63946"/>
+            <path d="M20 34 L12 34 M16 30 L12 34 L16 38" stroke="#e63946" stroke-width="2.2" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>`
+    };
+    return icons[icon] || icons.press;
+}
+
 const splits = [
     { id: 'chest_biceps', label: 'Prsa + Biceps' },
     { id: 'shoulders_triceps', label: 'Ramena + Triceps' },
@@ -451,124 +633,166 @@ const splits = [
 const db = {
     gym: {
         chest_biceps: [
-            { id: 'gc1', part: 'Prsa', name: 'Tlaky s jednoručkami na šikmé lavici (30°)', target: 'Horní prsa', desc: 'Hloubkové protažení dole, lopatky stažené do lavice, s výdechem vytlač nad hrudník.', q: 'incline dumbbell press form' },
-            { id: 'gc2', part: 'Prsa', name: 'Technogym Chest Press (rovný stroj)', target: 'Střední prsa', desc: 'Záda pevně v opěrce bez zapojení beder. Bezpečný tlak do maxima, nahoře 1 s zatni.', q: 'machine chest press technogym form' },
-            { id: 'gc3', part: 'Prsa', name: 'Rozpažování s jednoručkami na rovné lavici', target: 'Vnější & střední prsa', desc: 'Mírně pokrčené lokty, velkým obloukem do protažení a plynule zpět nad hrudník.', q: 'dumbbell chest fly form' },
-            { id: 'gc4', part: 'Prsa', name: 'Protisměrné kladky (Cable Crossover)', target: 'Spodní & vnitřní prsa', desc: 'Kladky v úrovni ramen, stálé napětí po celé dráze. Spoj madla před hrudníkem.', q: 'cable crossover chest form' },
-            { id: 'gc5', part: 'Prsa', name: 'Technogym Pectoral (motýlek / Peck-Deck)', target: 'Izolovaná pumpa prsou', desc: 'Lokty v úrovni hrudníku, velkým obloukem spoj ruce a pomalu vracej do protažení.', q: 'pec deck fly machine form' },
-            { id: 'gc6', part: 'Prsa', name: 'Technogym Incline Chest Press (šikmý stroj)', target: 'Horní prsa', desc: 'Vedená dráha bez zátěže na bedra, ideální na bezpečné dotlačení do selhání.', q: 'incline chest press machine form' },
-            { id: 'gb1', part: 'Biceps', name: 'Bicepsový zdvih na šikmé lavici (45°)', target: 'Dlouhá hlava bicepsu', desc: 'Záda v opěrce, ruce visí svisle dolů – maximální protažení a plynulý zdvih.', q: 'incline dumbbell curl form' },
-            { id: 'gb2', part: 'Biceps', name: 'Biceps na spodní kladce (rovná tyč / lano)', target: 'Celý biceps', desc: 'Stálé napětí po celé dráze, lokty přilepené u těla, nahoře 1 s silně zatni.', q: 'cable bicep curl form' },
-            { id: 'gb3', part: 'Biceps', name: 'Kladivové zdvihy v sedě s oporou', target: 'Tloušťka paže & předloktí', desc: 'Dlaně směřují k sobě (palce nahoru), opora zad šetří bedra.', q: 'seated hammer curl form' },
-            { id: 'gb4', part: 'Biceps', name: 'Scottova lavice / stroj (Preacher Curl)', target: 'Spodní část bicepsu', desc: 'Paže opřené o podložku izolují čistě biceps bez švihu.', q: 'preacher curl machine form' },
-            { id: 'gb5', part: 'Biceps', name: 'Koncentrovaný zdvih s loktem o stehno', target: 'Vrchol bicepsu', desc: 'Loket pevně zapřený zevnitř stehna, pomalu vytahuj činku k rameni.', q: 'concentration curl form' },
-            { id: 'gb6', part: 'Biceps', name: 'Biceps na horní kladce (jednoruč)', target: 'Tvarování bicepsu', desc: 'Stůj bokem ke kladce, ruka v úrovni ramene, stahuj pěst ke spánku.', q: 'single arm high cable curl form' }
+            { id: 'gc1', part: 'Prsa', icon: 'press', name: 'Tlaky s jednoručkami na šikmé lavici (30°)', target: 'Horní prsa', desc: 'Hloubkové protažení dole, lopatky stažené do lavice, s výdechem vytlač nad hrudník.' },
+            { id: 'gc2', part: 'Prsa', icon: 'press', name: 'Technogym Chest Press (rovný stroj)', target: 'Střední prsa', desc: 'Záda pevně v opěrce bez zapojení beder. Bezpečný tlak do maxima, nahoře 1 s zatni.' },
+            { id: 'gc3', part: 'Prsa', icon: 'fly', name: 'Rozpažování s jednoručkami na rovné lavici', target: 'Vnější & střední prsa', desc: 'Mírně pokrčené lokty, velkým obloukem do protažení a plynule zpět nad hrudník.' },
+            { id: 'gc4', part: 'Prsa', icon: 'fly', name: 'Protisměrné kladky (Cable Crossover)', target: 'Spodní & vnitřní prsa', desc: 'Kladky v úrovni ramen, stálé napětí po celé dráze. Spoj madla před hrudníkem.' },
+            { id: 'gc5', part: 'Prsa', icon: 'fly', name: 'Technogym Pectoral (motýlek / Peck-Deck)', target: 'Izolovaná pumpa prsou', desc: 'Lokty v úrovni hrudníku, velkým obloukem spoj ruce a pomalu vracej do protažení.' },
+            { id: 'gc6', part: 'Prsa', icon: 'press', name: 'Technogym Incline Chest Press (šikmý stroj)', target: 'Horní prsa', desc: 'Vedená dráha bez zátěže na bedra, ideální na bezpečné dotlačení do selhání.' },
+            { id: 'gb1', part: 'Biceps', icon: 'curl', name: 'Bicepsový zdvih na šikmé lavici (45°)', target: 'Dlouhá hlava bicepsu', desc: 'Záda v opěrce, ruce visí svisle dolů – maximální protažení a plynulý zdvih.' },
+            { id: 'gb2', part: 'Biceps', icon: 'curl', name: 'Biceps na spodní kladce (rovná tyč / lano)', target: 'Celý biceps', desc: 'Stálé napětí po celé dráze, lokty přilepené u těla, nahoře 1 s silně zatni.' },
+            { id: 'gb3', part: 'Biceps', icon: 'curl', name: 'Kladivové zdvihy v sedě s oporou', target: 'Tloušťka paže & předloktí', desc: 'Dlaně směřují k sobě (palce nahoru), opora zad šetří bedra.' },
+            { id: 'gb4', part: 'Biceps', icon: 'curl', name: 'Scottova lavice / stroj (Preacher Curl)', target: 'Spodní část bicepsu', desc: 'Paže opřené o podložku izolují čistě biceps bez švihu.' },
+            { id: 'gb5', part: 'Biceps', icon: 'curl', name: 'Koncentrovaný zdvih s loktem o stehno', target: 'Vrchol bicepsu', desc: 'Loket pevně zapřený zevnitř stehna, pomalu vytahuj činku k rameni.' },
+            { id: 'gb6', part: 'Biceps', icon: 'curl', name: 'Biceps na horní kladce (jednoruč)', target: 'Tvarování bicepsu', desc: 'Stůj bokem ke kladce, ruka v úrovni ramene, stahuj pěst ke spánku.' }
         ],
         shoulders_triceps: [
-            { id: 'gs1', part: 'Ramena', name: 'Tlaky na ramena v sedě s jednoručkami', target: 'Přední & střední delty', desc: 'Opěrka 80°, bedra pevně přitisknutá. Tlač činky nad hlavu bez záklonu.', q: 'seated dumbbell shoulder press form' },
-            { id: 'gs2', part: 'Ramena', name: 'Upažování s jednoručkami v sedě', target: 'Šířka ramen', desc: 'Bez švihu trupem zvedej paže do úrovně ramen, malíková hrana lehce nahoru.', q: 'seated lateral raise form' },
-            { id: 'gs3', part: 'Ramena', name: 'Face Pulls na horní kladce s lanem', target: 'Zadní delty & lopatky', desc: 'Tah lana k obličeji, lokty do stran. Nahoře 1–2 s stáhni lopatky.', q: 'cable face pull form' },
-            { id: 'gs4', part: 'Ramena', name: 'Technogym Shoulder Press (stroj)', target: 'Síla & objem ramen', desc: 'Záda v opěrce šetří bedra i nerv. Bezpečné dotlačení do plného záběru.', q: 'machine shoulder press form' },
-            { id: 'gs5', part: 'Ramena', name: 'Upažování na spodní kladce (jednoruč)', target: 'Střední delty', desc: 'Stálé napětí po celé dráze, druhou rukou se chyť konstrukce.', q: 'cable lateral raise form' },
-            { id: 'gs6', part: 'Ramena', name: 'Obrácený Peck-Deck (zadní delty)', target: 'Zadní ramena', desc: 'Sed čelem k opěrce, táhni madla obloukem dozadu.', q: 'reverse pec deck form' },
-            { id: 'gt1', part: 'Triceps', name: 'Stahování horní kladky s lanem', target: 'Celý triceps', desc: 'Lokty přilepené u těla. Dole roztáhni konce lana do stran a zatni.', q: 'tricep rope pushdown form' },
-            { id: 'gt2', part: 'Triceps', name: 'Francouzský tlak s jednoručkami vleže', target: 'Dlouhá hlava tricepsu', desc: 'Leh na lavici chrání bedra. Spouštěj činky vedle spánků a vytlač.', q: 'dumbbell skull crusher form' },
-            { id: 'gt3', part: 'Triceps', name: 'Extenze za hlavou na kladce s lanem', target: 'Dlouhá hlava tricepsu', desc: 'Zády ke kladce, lokty směřují vpřed, propínej paže dopředu.', q: 'overhead cable tricep extension form' },
-            { id: 'gt4', part: 'Triceps', name: 'Tricepsové stahování podhmatem (jednoruč)', target: 'Vnitřní hlava tricepsu', desc: 'Dlaň k sobě, loket u těla, izolovaně dotlač do úplného propnutí.', q: 'reverse grip single arm cable pushdown' },
-            { id: 'gt5', part: 'Triceps', name: 'Kickback na spodní kladce s oporou', target: 'Vnější hlava tricepsu', desc: 'Druhou rukou se opři o konstrukci, propínej loket dozadu.', q: 'cable tricep kickback form' },
-            { id: 'gt6', part: 'Triceps', name: 'Stahování rovné / V-tyče na horní kladce', target: 'Síla tricepsu', desc: 'Pevný postoj, mírný předklon, tlač tyč až k stehnům.', q: 'v bar tricep pushdown form' }
+            { id: 'gs1', part: 'Ramena', icon: 'press', name: 'Tlaky na ramena v sedě s jednoručkami', target: 'Přední & střední delty', desc: 'Opěrka 80°, bedra pevně přitisknutá. Tlač činky nad hlavu bez záklonu.' },
+            { id: 'gs2', part: 'Ramena', icon: 'fly', name: 'Upažování s jednoručkami v sedě', target: 'Šířka ramen', desc: 'Bez švihu trupem zvedej paže do úrovně ramen, malíková hrana lehce nahoru.' },
+            { id: 'gs3', part: 'Ramena', icon: 'row', name: 'Face Pulls na horní kladce s lanem', target: 'Zadní delty & lopatky', desc: 'Tah lana k obličeji, lokty do stran. Nahoře 1–2 s stáhni lopatky.' },
+            { id: 'gs4', part: 'Ramena', icon: 'press', name: 'Technogym Shoulder Press (stroj)', target: 'Síla & objem ramen', desc: 'Záda v opěrce šetří bedra i nerv. Bezpečné dotlačení do plného záběru.' },
+            { id: 'gs5', part: 'Ramena', icon: 'fly', name: 'Upažování na spodní kladce (jednoruč)', target: 'Střední delty', desc: 'Stálé napětí po celé dráze, druhou rukou se chyť konstrukce.' },
+            { id: 'gs6', part: 'Ramena', icon: 'fly', name: 'Obrácený Peck-Deck (zadní delty)', target: 'Zadní ramena', desc: 'Sed čelem k opěrce, táhni madla obloukem dozadu.' },
+            { id: 'gt1', part: 'Triceps', icon: 'pull', name: 'Stahování horní kladky s lanem', target: 'Celý triceps', desc: 'Lokty přilepené u těla. Dole roztáhni konce lana do stran a zatni.' },
+            { id: 'gt2', part: 'Triceps', icon: 'press', name: 'Francouzský tlak s jednoručkami vleže', target: 'Dlouhá hlava tricepsu', desc: 'Leh na lavici chrání bedra. Spouštěj činky vedle spánků a vytlač.' },
+            { id: 'gt3', part: 'Triceps', icon: 'pull', name: 'Extenze za hlavou na kladce s lanem', target: 'Dlouhá hlava tricepsu', desc: 'Zády ke kladce, lokty směřují vpřed, propínej paže dopředu.' },
+            { id: 'gt4', part: 'Triceps', icon: 'pull', name: 'Tricepsové stahování podhmatem (jednoruč)', target: 'Vnitřní hlava tricepsu', desc: 'Dlaň k sobě, loket u těla, izolovaně dotlač do úplného propnutí.' },
+            { id: 'gt5', part: 'Triceps', icon: 'row', name: 'Kickback na spodní kladce s oporou', target: 'Vnější hlava tricepsu', desc: 'Druhou rukou se opři o konstrukci, propínej loket dozadu.' },
+            { id: 'gt6', part: 'Triceps', icon: 'pull', name: 'Stahování rovné / V-tyče na horní kladce', target: 'Síla tricepsu', desc: 'Pevný postoj, mírný předklon, tlač tyč až k stehnům.' }
         ],
         back_abs: [
-            { id: 'gba1', part: 'Záda', name: 'Stahování horní kladky na široko', target: 'Šířka zad (tvar V)', desc: 'Mírný záklon, táhni tyč k horní části hrudníku, lokty do boků.', q: 'wide grip lat pulldown form' },
-            { id: 'gba2', part: 'Záda', name: 'Přítahy na stroji s oporou hrudníku', target: 'Střed zad & mezilopatkové', desc: 'Opora hrudníku chrání bedra i sedací nerv. Silně stáhni lopatky.', q: 'chest supported row machine form' },
-            { id: 'gba3', part: 'Záda', name: 'Přítahy spodní kladky v sedě (veslování)', target: 'Tloušťka zad', desc: 'Rovná záda bez houpání trupem, přitahuj madlo k pupíku.', q: 'seated cable row form' },
-            { id: 'gba4', part: 'Záda', name: 'Přítahy jednoručky s oporou o lavici', target: 'Široký sval zádový', desc: 'Koleno a dlaň na lavici bez tlaku na bedra. Táhni obloukem k pasu.', q: 'single arm dumbbell row bench form' },
-            { id: 'gba5', part: 'Záda', name: 'Stahování kladky s nataženýma rukama', target: 'Izolace širokého svalu', desc: 'Mírně pokrčené lokty, stahuj tyč obloukem až ke stehnům.', q: 'straight arm lat pulldown form' },
-            { id: 'gba6', part: 'Záda', name: 'Stahování horní kladky úzkým úchopem (V-madlo)', target: 'Spodní část latissimů', desc: 'Stahuj madlo na horní hrudník, lokty drž těsně u těla.', q: 'close grip v bar lat pulldown form' },
-            { id: 'gab1', part: 'Břicho', name: 'Zkracovačky na horní kladce vkleče', target: 'Celý přímý sval břišní', desc: 'Roluj hrudník k pánvi bez pohybu kyčlí, drž napětí po celou dobu.', q: 'kneeling cable crunch form' },
-            { id: 'gab2', part: 'Břicho', name: 'Technogym Abdominal Crunch (stroj)', target: 'Objem & rýsování břicha', desc: 'Opora zad, kontrolovaně bal hrudník k pánvi bez švihu.', q: 'ab crunch machine form' },
-            { id: 'gab3', part: 'Břicho', name: 'Pallof Press na kladce (antirotace)', target: 'Hluboký střed & pas', desc: 'Stůj bokem ke kladce, vytlač ruce vpřed a 2 s drž proti tahu.', q: 'cable pallof press form' },
-            { id: 'gab4', part: 'Břicho', name: 'Obrácené zkracovačky na podložce', target: 'Spodní břicho', desc: 'S výdechem odlep pánev od země ke hrudníku a pomalu vracej.', q: 'reverse crunch form' },
-            { id: 'gab5', part: 'Břicho', name: 'Woodchopper na kladce (úkosy)', target: 'Šikmé břišní svaly', desc: 'Stahuj kladku šikmo přes tělo bez kroucení v bedrech.', q: 'cable woodchopper form' },
-            { id: 'gab6', part: 'Břicho', name: 'Plank na předloktích (zpevnění)', target: 'Celý střed těla (core)', desc: 'Zatni hýždě i břicho, pánev podsazená, neprohýbej se v bedrech.', q: 'forearm plank proper form' }
+            { id: 'gba1', part: 'Záda', icon: 'pull', name: 'Stahování horní kladky na široko', target: 'Šířka zad (tvar V)', desc: 'Mírný záklon, táhni tyč k horní části hrudníku, lokty do boků.' },
+            { id: 'gba2', part: 'Záda', icon: 'row', name: 'Přítahy na stroji s oporou hrudníku', target: 'Střed zad & mezilopatkové', desc: 'Opora hrudníku chrání bedra i sedací nerv. Silně stáhni lopatky.' },
+            { id: 'gba3', part: 'Záda', icon: 'row', name: 'Přítahy spodní kladky v sedě (veslování)', target: 'Tloušťka zad', desc: 'Rovná záda bez houpání trupem, přitahuj madlo k pupíku.' },
+            { id: 'gba4', part: 'Záda', icon: 'row', name: 'Přítahy jednoručky s oporou o lavici', target: 'Široký sval zádový', desc: 'Koleno a dlaň na lavici bez tlaku na bedra. Táhni obloukem k pasu.' },
+            { id: 'gba5', part: 'Záda', icon: 'pull', name: 'Stahování kladky s nataženýma rukama', target: 'Izolace širokého svalu', desc: 'Mírně pokrčené lokty, stahuj tyč obloukem až ke stehnům.' },
+            { id: 'gba6', part: 'Záda', icon: 'pull', name: 'Stahování horní kladky úzkým úchopem (V-madlo)', target: 'Spodní část latissimů', desc: 'Stahuj madlo na horní hrudník, lokty drž těsně u těla.' },
+            { id: 'gab1', part: 'Břicho', icon: 'abs', name: 'Zkracovačky na horní kladce vkleče', target: 'Celý přímý sval břišní', desc: 'Roluj hrudník k pánvi bez pohybu kyčlí, drž napětí po celou dobu.' },
+            { id: 'gab2', part: 'Břicho', icon: 'abs', name: 'Technogym Abdominal Crunch (stroj)', target: 'Objem & rýsování břicha', desc: 'Opora zad, kontrolovaně bal hrudník k pánvi bez švihu.' },
+            { id: 'gab3', part: 'Břicho', icon: 'row', name: 'Pallof Press na kladce (antirotace)', target: 'Hluboký střed & pas', desc: 'Stůj bokem ke kladce, vytlač ruce vpřed a 2 s drž proti tahu.' },
+            { id: 'gab4', part: 'Břicho', icon: 'abs', name: 'Obrácené zkracovačky na podložce', target: 'Spodní břicho', desc: 'S výdechem odlep pánev od země ke hrudníku a pomalu vracej.' },
+            { id: 'gab5', part: 'Břicho', icon: 'abs', name: 'Woodchopper na kladce (úkosy)', target: 'Šikmé břišní svaly', desc: 'Stahuj kladku šikmo přes tělo bez kroucení v bedrech.' },
+            { id: 'gab6', part: 'Břicho', icon: 'abs', name: 'Plank na předloktích (zpevnění)', target: 'Celý střed těla (core)', desc: 'Zatni hýždě i břicho, pánev podsazená, neprohýbej se v bedrech.' }
         ],
         legs: [
-            { id: 'gl1', part: 'Nohy', name: 'Technogym Leg Press (šikmý / horizontální)', target: 'Přední stehna & hýždě', desc: 'Bedra pevně opřená o sedačku! Kontrolovaně dolů a patami tlač nahoru.', q: 'leg press machine proper form' },
-            { id: 'gl2', part: 'Nohy', name: 'Předkopávání na stroji (Leg Extension)', target: 'Přední strana stehen', desc: 'Izolovaný cvik bez zátěže zad. Nahoře 1–2 s silně zatni kvadricepsy.', q: 'leg extension machine form' },
-            { id: 'gl3', part: 'Nohy', name: 'Zakopávání na stroji vleže / v sedě', target: 'Zadní strana stehen (hamstringy)', desc: 'Šetrné k bedrům, plynule přitahuj paty k hýždím.', q: 'seated leg curl machine form' },
-            { id: 'gl4', part: 'Nohy', name: 'Rumunský mrtvý tah s jednoručkami', target: 'Hamstringy & hýždě', desc: 'Rovná záda, tlač zadek dozadu, činky jezdí těsně po nohou.', q: 'dumbbell romanian deadlift form' },
-            { id: 'gl5', part: 'Nohy', name: 'Unožování / Snožování na stroji', target: 'Vnitřní & vnější stehna', desc: 'Opřená záda, stabilizuje kyčle a pomáhá při problémech s piriformisem.', q: 'hip abductor adductor machine form' },
-            { id: 'gl6', part: 'Nohy', name: 'Výpony na lýtka na Leg Pressu / stroji', target: 'Lýtka', desc: 'Špičky na okraji podložky, plný rozsah nahoru i dolů.', q: 'leg press calf raise form' }
+            { id: 'gl1', part: 'Nohy', icon: 'squat', name: 'Technogym Leg Press (šikmý / horizontální)', target: 'Přední stehna & hýždě', desc: 'Bedra pevně opřená o sedačku! Kontrolovaně dolů a patami tlač nahoru.' },
+            { id: 'gl2', part: 'Nohy', icon: 'squat', name: 'Předkopávání na stroji (Leg Extension)', target: 'Přední strana stehen', desc: 'Izolovaný cvik bez zátěže zad. Nahoře 1–2 s silně zatni kvadricepsy.' },
+            { id: 'gl3', part: 'Nohy', icon: 'rdl', name: 'Zakopávání na stroji vleže / v sedě', target: 'Zadní strana stehen (hamstringy)', desc: 'Šetrné k bedrům, plynule přitahuj paty k hýždím.' },
+            { id: 'gl4', part: 'Nohy', icon: 'rdl', name: 'Rumunský mrtvý tah s jednoručkami', target: 'Hamstringy & hýždě', desc: 'Rovná záda, tlač zadek dozadu, činky jezdí těsně po nohou.' },
+            { id: 'gl5', part: 'Nohy', icon: 'fly', name: 'Unožování / Snožování na stroji', target: 'Vnitřní & vnější stehna', desc: 'Opřená záda, stabilizuje kyčle a pomáhá při problémech s piriformisem.' },
+            { id: 'gl6', part: 'Nohy', icon: 'squat', name: 'Výpony na lýtka na Leg Pressu / stroji', target: 'Lýtka', desc: 'Špičky na okraji podložky, plný rozsah nahoru i dolů.' }
         ]
     },
     home: {
         chest_biceps: [
-            { id: 'hc1', part: 'Prsa', name: 'Šikmé kliky (nohy na gauči) s gumou', target: 'Horní prsa', desc: 'Guma přes lopatky pod dlaně, nohy výš. Pomalu dolů, nahoře zatni.', q: 'decline banded push up form' },
-            { id: 'hc2', part: 'Prsa', name: 'Široké kliky s pauzou dole', target: 'Střední prsa', desc: 'Zastav 2 cm nad zemí na 1–2 s a explozivně vytlač nahoru.', q: 'wide grip pause push up form' },
-            { id: 'hc3', part: 'Prsa', name: 'Rozpažování vleže na podložce (Floor Fly)', target: 'Vnější prsa', desc: 'Leh na zádech, obloukem spusť loket k zemi a zatnutím vrať.', q: 'dumbbell floor fly form' },
-            { id: 'hc4', part: 'Prsa', name: 'Tlak s jednoručkou vleže (Floor Press)', target: 'Střední prsa', desc: 'Leh na zádech šetří bedra. Kontrolovaně spouštěj loket k zemi.', q: 'dumbbell floor press form' },
-            { id: 'hc5', part: 'Prsa', name: 'Stahování gumy před hrudníkem (Chest Fly)', target: 'Vnitřní prsa', desc: 'Guma za zády, velkým obloukem spoj dlaně před hrudníkem.', q: 'resistance band chest fly form' },
-            { id: 'hc6', part: 'Prsa', name: 'Kliky s rukama na gauči (snazší varianta)', target: 'Spodní prsa & pumpa', desc: 'Perfektní na závěrečné dopumpování s dlouhou kontrolou.', q: 'incline push up couch form' },
-            { id: 'hb1', part: 'Biceps', name: 'Bicepsový zdvih s gumou (stoj na gumě)', target: 'Celý biceps', desc: 'Lokty pevně u těla, s výdechem táhni k ramenům, nahoře zatni.', q: 'resistance band bicep curl form' },
-            { id: 'hb2', part: 'Biceps', name: 'Bicepsový zdvih s jednoručkou s oporou', target: 'Vrchol bicepsu', desc: 'V sedě, loket opřený o stehno (šetří bedra). Bez švihu.', q: 'concentration curl dumbbell form' },
-            { id: 'hb3', part: 'Biceps', name: 'Kladivové zdvihy v sedě s oporou zad', target: 'Tloušťka paže & předloktí', desc: 'Záda opřená o židli/gauč, palce nahoru.', q: 'seated hammer curl dumbbell form' },
-            { id: 'hb4', part: 'Biceps', name: 'Zdvih s gumou upevněnou za zády', target: 'Dlouhá hlava bicepsu', desc: 'Maximální protažení dole jako na šikmé lavici.', q: 'behind the back band bicep curl' },
-            { id: 'hb5', part: 'Biceps', name: 'Pomalé spouštění (negativní opakování)', target: 'Síla & hustota bicepsu', desc: 'Zvedni oběma rukama, spouštěj jen jednou po dobu 4 sekund.', q: 'eccentric bicep curl dumbbell' },
-            { id: 'hb6', part: 'Biceps', name: 'Izometrická výdrž v polovině dráhy (90°)', target: 'Vytrvalost & pálení', desc: 'Drž jednoručku nebo gumu v pravém úhlu 20–30 sekund.', q: 'isometric bicep curl hold' }
+            { id: 'hc1', part: 'Prsa', icon: 'press', name: 'Šikmé kliky (nohy na gauči) s gumou', target: 'Horní prsa', desc: 'Guma přes lopatky pod dlaně, nohy výš. Pomalu dolů, nahoře zatni.' },
+            { id: 'hc2', part: 'Prsa', icon: 'press', name: 'Široké kliky s pauzou dole', target: 'Střední prsa', desc: 'Zastav 2 cm nad zemí na 1–2 s a explozivně vytlač nahoru.' },
+            { id: 'hc3', part: 'Prsa', icon: 'fly', name: 'Rozpažování vleže na podložce (Floor Fly)', target: 'Vnější prsa', desc: 'Leh na zádech, obloukem spusť loket k zemi a zatnutím vrať.' },
+            { id: 'hc4', part: 'Prsa', icon: 'press', name: 'Tlak s jednoručkou vleže (Floor Press)', target: 'Střední prsa', desc: 'Leh na zádech šetří bedra. Kontrolovaně spouštěj loket k zemi.' },
+            { id: 'hc5', part: 'Prsa', icon: 'fly', name: 'Stahování gumy před hrudníkem (Chest Fly)', target: 'Vnitřní prsa', desc: 'Guma za zády, velkým obloukem spoj dlaně před hrudníkem.' },
+            { id: 'hc6', part: 'Prsa', icon: 'press', name: 'Kliky s rukama na gauči (snazší varianta)', target: 'Spodní prsa & pumpa', desc: 'Perfektní na závěrečné dopumpování s dlouhou kontrolou.' },
+            { id: 'hb1', part: 'Biceps', icon: 'curl', name: 'Bicepsový zdvih s gumou (stoj na gumě)', target: 'Celý biceps', desc: 'Lokty pevně u těla, s výdechem táhni k ramenům, nahoře zatni.' },
+            { id: 'hb2', part: 'Biceps', icon: 'curl', name: 'Bicepsový zdvih s jednoručkou s oporou', target: 'Vrchol bicepsu', desc: 'V sedě, loket opřený o stehno (šetří bedra). Bez švihu.' },
+            { id: 'hb3', part: 'Biceps', icon: 'curl', name: 'Kladivové zdvihy v sedě s oporou zad', target: 'Tloušťka paže & předloktí', desc: 'Záda opřená o židli/gauč, palce nahoru.' },
+            { id: 'hb4', part: 'Biceps', icon: 'curl', name: 'Zdvih s gumou upevněnou za zády', target: 'Dlouhá hlava bicepsu', desc: 'Maximální protažení dole jako na šikmé lavici.' },
+            { id: 'hb5', part: 'Biceps', icon: 'curl', name: 'Pomalé spouštění (negativní opakování)', target: 'Síla & hustota bicepsu', desc: 'Zvedni oběma rukama, spouštěj jen jednou po dobu 4 sekund.' },
+            { id: 'hb6', part: 'Biceps', icon: 'curl', name: 'Izometrická výdrž v polovině dráhy (90°)', target: 'Vytrvalost & pálení', desc: 'Drž jednoručku nebo gumu v pravém úhlu 20–30 sekund.' }
         ],
         shoulders_triceps: [
-            { id: 'hs1', part: 'Ramena', name: 'Tlaky na ramena vkleče s jednoručkou', target: 'Přední & střední delty', desc: 'Vkleče na podložce, zpevni břicho i hýždě, bez záklonu.', q: 'kneeling single arm dumbbell shoulder press' },
-            { id: 'hs2', part: 'Ramena', name: 'Upažování s gumou / jednoručkou', target: 'Šířka ramen', desc: 'Bez švihu trupem zvedej paži do úrovně ramene.', q: 'resistance band lateral raise form' },
-            { id: 'hs3', part: 'Ramena', name: 'Face Pulls s gumou (rozpažování)', target: 'Zadní delty & lopatky', desc: 'Tah k obličeji, lokty do stran, 1–2 s stáhni lopatky.', q: 'resistance band face pull form' },
-            { id: 'hs4', part: 'Ramena', name: 'Arnoldovy tlaky vkleče s jednoručkou', target: 'Komplexní ramena', desc: 'Začni dlaní k sobě, při tlaku vzhůru plynule vytoč vpřed.', q: 'kneeling arnold press dumbbell' },
-            { id: 'hs5', part: 'Ramena', name: 'Upažování v předklonu s oporou o gauč', target: 'Zadní ramena', desc: 'Druhou rukou se opři o gauč (šetří bedra). Zvedej do strany.', q: 'bent over rear delt fly supported' },
-            { id: 'hs6', part: 'Ramena', name: 'Předpažování s gumou / jednoručkou', target: 'Přední delty', desc: 'Zvedej paži vpřed do výšky očí, pomalu spouštěj.', q: 'front raise resistance band form' },
-            { id: 'ht1', part: 'Triceps', name: 'Stahování horní gumy (náhrada kladky)', target: 'Celý triceps', desc: 'Guma vysoko, lokty u těla, dole 1 s silně zatni.', q: 'resistance band tricep pushdown form' },
-            { id: 'ht2', part: 'Triceps', name: 'Francouzský tlak vleže s jednoručkou', target: 'Dlouhá hlava tricepsu', desc: 'Leh na podložce chrání bedra, spouštěj činku vedle hlavy.', q: 'dumbbell floor skull crusher form' },
-            { id: 'ht3', part: 'Triceps', name: 'Úzké / diamantové kliky (nebo o gauč)', target: 'Objem tricepsu', desc: 'Dlaně blízko u sebe pod hrudníkem, lokty těsně u těla.', q: 'diamond push up form' },
-            { id: 'ht4', part: 'Triceps', name: 'Extenze za hlavou s gumou', target: 'Dlouhá hlava tricepsu', desc: 'Lokty směřují vpřed, propínej paže nad hlavu bez prohýbání.', q: 'overhead band tricep extension form' },
-            { id: 'ht5', part: 'Triceps', name: 'Kickback s jednoručkou s oporou o gauč', target: 'Vnější hlava tricepsu', desc: 'Koleno a dlaň na gauči, propínej loket dozadu.', q: 'supported dumbbell tricep kickback' },
-            { id: 'ht6', part: 'Triceps', name: 'Pomalé tricepsové kliky ze zvýšené opory', target: 'Rýsování paží', desc: 'Spouštěj se 3 sekundy dolů s lokty u žeber.', q: 'incline close grip push up form' }
+            { id: 'hs1', part: 'Ramena', icon: 'press', name: 'Tlaky na ramena vkleče s jednoručkou', target: 'Přední & střední delty', desc: 'Vkleče na podložce, zpevni břicho i hýždě, bez záklonu.' },
+            { id: 'hs2', part: 'Ramena', icon: 'fly', name: 'Upažování s gumou / jednoručkou', target: 'Šířka ramen', desc: 'Bez švihu trupem zvedej paži do úrovně ramene.' },
+            { id: 'hs3', part: 'Ramena', icon: 'row', name: 'Face Pulls s gumou (rozpažování)', target: 'Zadní delty & lopatky', desc: 'Tah k obličeji, lokty do stran, 1–2 s stáhni lopatky.' },
+            { id: 'hs4', part: 'Ramena', icon: 'press', name: 'Arnoldovy tlaky vkleče s jednoručkou', target: 'Komplexní ramena', desc: 'Začni dlaní k sobě, při tlaku vzhůru plynule vytoč vpřed.' },
+            { id: 'hs5', part: 'Ramena', icon: 'fly', name: 'Upažování v předklonu s oporou o gauč', target: 'Zadní ramena', desc: 'Druhou rukou se opři o gauč (šetří bedra). Zvedej do strany.' },
+            { id: 'hs6', part: 'Ramena', icon: 'press', name: 'Předpažování s gumou / jednoručkou', target: 'Přední delty', desc: 'Zvedej paži vpřed do výšky očí, pomalu spouštěj.' },
+            { id: 'ht1', part: 'Triceps', icon: 'pull', name: 'Stahování horní gumy (náhrada kladky)', target: 'Celý triceps', desc: 'Guma vysoko, lokty u těla, dole 1 s silně zatni.' },
+            { id: 'ht2', part: 'Triceps', icon: 'press', name: 'Francouzský tlak vleže s jednoručkou', target: 'Dlouhá hlava tricepsu', desc: 'Leh na podložce chrání bedra, spouštěj činku vedle hlavy.' },
+            { id: 'ht3', part: 'Triceps', icon: 'press', name: 'Úzké / diamantové kliky (nebo o gauč)', target: 'Objem tricepsu', desc: 'Dlaně blízko u sebe pod hrudníkem, lokty těsně u těla.' },
+            { id: 'ht4', part: 'Triceps', icon: 'pull', name: 'Extenze za hlavou s gumou', target: 'Dlouhá hlava tricepsu', desc: 'Lokty směřují vpřed, propínej paže nad hlavu bez prohýbání.' },
+            { id: 'ht5', part: 'Triceps', icon: 'row', name: 'Kickback s jednoručkou s oporou o gauč', target: 'Vnější hlava tricepsu', desc: 'Koleno a dlaň na gauči, propínej loket dozadu.' },
+            { id: 'ht6', part: 'Triceps', icon: 'press', name: 'Pomalé tricepsové kliky ze zvýšené opory', target: 'Rýsování paží', desc: 'Spouštěj se 3 sekundy dolů s lokty u žeber.' }
         ],
         back_abs: [
-            { id: 'hba1', part: 'Záda', name: 'Stahování horní gumy (náhrada kladky)', target: 'Šířka zad (tvar V)', desc: 'Vkleče stahuj ruce k ramenům, lokty tlač do boků.', q: 'kneeling band lat pulldown form' },
-            { id: 'hba2', part: 'Záda', name: 'Přítahy jednoručky s oporou o gauč', target: 'Široký sval zádový', desc: 'Koleno a dlaň na gauči, táhni činku obloukem k pasu.', q: 'single arm dumbbell row form' },
-            { id: 'hba3', part: 'Záda', name: 'Veslování s gumou v sedě', target: 'Tloušťka zad', desc: 'Guma za chodidla, rovná záda, přitahuj ruce k pupíku.', q: 'seated resistance band row form' },
-            { id: 'hba4', part: 'Záda', name: 'Rozpažování s gumou (Face Pulls)', target: 'Mezilopatkové svaly', desc: 'Tah k obličeji, lokty do stran, 1–2 s stáhni lopatky.', q: 'resistance band pull apart form' },
-            { id: 'hba5', part: 'Záda', name: 'Stahování gumy s nataženýma rukama', target: 'Izolace latissimů', desc: 'Guma vysoko, mírný předklon, stahuj obloukem ke stehnům.', q: 'straight arm band pulldown form' },
-            { id: 'hba6', part: 'Záda', name: 'Superman s pauzou (šetrná výdrž)', target: 'Vzpřimovače bez švihu', desc: 'Leh na břiše, jemně zvedni hrudník 5 cm nad zem a drž 3 s.', q: 'superman exercise hold form' },
-            { id: 'hab1', part: 'Břicho', name: 'Zkracovačky na horní gumě vkleče', target: 'Objem & rýsování břicha', desc: 'Guma nahoře za zády, roluj hrudník k pánvi.', q: 'kneeling band crunch form' },
-            { id: 'hab2', part: 'Břicho', name: 'Obrácené zkracovačky na podložce', target: 'Spodní břicho', desc: 'S výdechem odlep pánev od země a pomalu vracej.', q: 'reverse crunch proper form' },
-            { id: 'hab3', part: 'Břicho', name: 'Pallof Press s gumou (antirotace)', target: 'Pas & hluboký střed', desc: 'Vytlač ruce vpřed a 2 s drž proti tahu gumy.', q: 'band pallof press form' },
-            { id: 'hab4', part: 'Břicho', name: 'Ruský twist s jednoručkou', target: 'Šikmé břišní svaly', desc: 'Paty opřené o zem, rovná záda, otáčej trupem.', q: 'russian twist heels down form' },
-            { id: 'hab5', part: 'Břicho', name: 'Dead Bug s tlakem jednoručky vzhůru', target: 'Stabilita beder & core', desc: 'Bedra přitisknutá k zemi, střídavě natahuj nohy.', q: 'dead bug exercise proper form' },
-            { id: 'hab6', part: 'Břicho', name: 'Boční Plank (zpevnění pasu)', target: 'Boční korzet břicha', desc: 'Drž tělo v přímce na předloktí 25–30 s na stranu.', q: 'side plank proper form' }
+            { id: 'hba1', part: 'Záda', icon: 'pull', name: 'Stahování horní gumy (náhrada kladky)', target: 'Šířka zad (tvar V)', desc: 'Vkleče stahuj ruce k ramenům, lokty tlač do boků.' },
+            { id: 'hba2', part: 'Záda', icon: 'row', name: 'Přítahy jednoručky s oporou o gauč', target: 'Široký sval zádový', desc: 'Koleno a dlaň na gauči, táhni činku obloukem k pasu.' },
+            { id: 'hba3', part: 'Záda', icon: 'row', name: 'Veslování s gumou v sedě', target: 'Tloušťka zad', desc: 'Guma za chodidla, rovná záda, přitahuj ruce k pupíku.' },
+            { id: 'hba4', part: 'Záda', icon: 'row', name: 'Rozpažování s gumou (Face Pulls)', target: 'Mezilopatkové svaly', desc: 'Tah k obličeji, lokty do stran, 1–2 s stáhni lopatky.' },
+            { id: 'hba5', part: 'Záda', icon: 'pull', name: 'Stahování gumy s nataženýma rukama', target: 'Izolace latissimů', desc: 'Guma vysoko, mírný předklon, stahuj obloukem ke stehnům.' },
+            { id: 'hba6', part: 'Záda', icon: 'pull', name: 'Superman s pauzou (šetrná výdrž)', target: 'Vzpřimovače bez švihu', desc: 'Leh na břiše, jemně zvedni hrudník 5 cm nad zem a drž 3 s.' },
+            { id: 'hab1', part: 'Břicho', icon: 'abs', name: 'Zkracovačky na horní gumě vkleče', target: 'Objem & rýsování břicha', desc: 'Guma nahoře za zády, roluj hrudník k pánvi.' },
+            { id: 'hab2', part: 'Břicho', icon: 'abs', name: 'Obrácené zkracovačky na podložce', target: 'Spodní břicho', desc: 'S výdechem odlep pánev od země a pomalu vracej.' },
+            { id: 'hab3', part: 'Břicho', icon: 'row', name: 'Pallof Press s gumou (antirotace)', target: 'Pas & hluboký střed', desc: 'Vytlač ruce vpřed a 2 s drž proti tahu gumy.' },
+            { id: 'hab4', part: 'Břicho', icon: 'abs', name: 'Ruský twist s jednoručkou', target: 'Šikmé břišní svaly', desc: 'Paty opřené o zem, rovná záda, otáčej trupem.' },
+            { id: 'hab5', part: 'Břicho', icon: 'abs', name: 'Dead Bug s tlakem jednoručky vzhůru', target: 'Stabilita beder & core', desc: 'Bedra přitisknutá k zemi, střídavě natahuj nohy.' },
+            { id: 'hab6', part: 'Břicho', icon: 'abs', name: 'Boční Plank (zpevnění pasu)', target: 'Boční korzet břicha', desc: 'Drž tělo v přímce na předloktí 25–30 s na stranu.' }
         ],
         legs: [
-            { id: 'hl1', part: 'Nohy', name: 'Bulharské dřepy o gauč', target: 'Přední stehna & hýždě', desc: 'Zadní nárt na gauči, rovná záda, tlač se přes patu přední nohy.', q: 'bulgarian split squat proper form' },
-            { id: 'hl2', part: 'Nohy', name: 'Dřepy s oporou zad o zeď (Wall Sit)', target: 'Přední strana stehen', desc: 'Záda pevně u zdi, kolena 90°. Bez tlaku na páteř.', q: 'wall sit proper form' },
-            { id: 'hl3', part: 'Nohy', name: 'Rumunský mrtvý tah s jednoručkou', target: 'Hamstringy & hýždě', desc: 'Mírně pokrčená kolena, tlač pánev dozadu, činka po nohou.', q: 'dumbbell romanian deadlift form' },
-            { id: 'hl4', part: 'Nohy', name: 'Glute Bridge (most) s jednoručkou', target: 'Hýždě & zadní stehna', desc: 'Činka na pánvi, zvedni pánev vzhůru a nahoře 2 s zatni.', q: 'dumbbell glute bridge form' },
-            { id: 'hl5', part: 'Nohy', name: 'Zakopávání s gumou vleže', target: 'Hamstringy', desc: 'Leh na břiše, guma za kotník, přitahuj patu k hýždím.', q: 'lying resistance band leg curl form' },
-            { id: 'hl6', part: 'Nohy', name: 'Výpony na lýtka na schodu / jednoruč', target: 'Lýtka', desc: 'Pomalu spusť patu dolů pro protažení a vytáhni na špičku.', q: 'single leg calf raise step form' }
+            { id: 'hl1', part: 'Nohy', icon: 'squat', name: 'Bulharské dřepy o gauč', target: 'Přední stehna & hýždě', desc: 'Zadní nárt na gauči, rovná záda, tlač se přes patu přední nohy.' },
+            { id: 'hl2', part: 'Nohy', icon: 'squat', name: 'Dřepy s oporou zad o zeď (Wall Sit)', target: 'Přední strana stehen', desc: 'Záda pevně u zdi, kolena 90°. Bez tlaku na páteř.' },
+            { id: 'hl3', part: 'Nohy', icon: 'rdl', name: 'Rumunský mrtvý tah s jednoručkou', target: 'Hamstringy & hýždě', desc: 'Mírně pokrčená kolena, tlač pánev dozadu, činka po nohou.' },
+            { id: 'hl4', part: 'Nohy', icon: 'rdl', name: 'Glute Bridge (most) s jednoručkou', target: 'Hýždě & zadní stehna', desc: 'Činka na pánvi, zvedni pánev vzhůru a nahoře 2 s zatni.' },
+            { id: 'hl5', part: 'Nohy', icon: 'rdl', name: 'Zakopávání s gumou vleže', target: 'Hamstringy', desc: 'Leh na břiše, guma za kotník, přitahuj patu k hýždím.' },
+            { id: 'hl6', part: 'Nohy', icon: 'squat', name: 'Výpony na lýtka na schodu / jednoruč', target: 'Lýtka', desc: 'Pomalu spusť patu dolů pro protažení a vytáhni na špičku.' }
         ]
     }
 };
 
-let state = JSON.parse(localStorage.getItem('fitpro_v2')) || {
+function todayISO() {
+    const d = new Date();
+    const off = d.getTimezoneOffset();
+    return new Date(d.getTime() - off * 60000).toISOString().split('T')[0];
+}
+
+function formatDateCZ(iso) {
+    const [y, m, d] = iso.split('-');
+    return `${parseInt(d,10)}. ${parseInt(m,10)}. ${y}`;
+}
+
+function getExerciseNameById(id) {
+    for (const mode of Object.keys(db)) {
+        for (const sp of Object.keys(db[mode])) {
+            const found = db[mode][sp].find(e => e.id === id);
+            if (found) return found.name;
+        }
+    }
+    return id;
+}
+
+let state = JSON.parse(localStorage.getItem('fitpro_v3')) || {
     mode: 'gym',
     split: 'chest_biceps',
-    logs: {}
+    selectedDate: todayISO(),
+    logs: {} // { exId: [ { iso: 'YYYY-MM-DD', ts, weight, sets, reps } ] }
 };
+if (!state.selectedDate) state.selectedDate = todayISO();
 
 function save() {
-    localStorage.setItem('fitpro_v2', JSON.stringify(state));
+    localStorage.setItem('fitpro_v3', JSON.stringify(state));
+}
+
+function selectDate(iso) {
+    if (!iso) return;
+    state.selectedDate = iso;
+    save();
+    render();
+}
+
+function changeDay(delta) {
+    const d = new Date(state.selectedDate + 'T12:00:00');
+    d.setDate(d.getDate() + delta);
+    state.selectedDate = d.toISOString().split('T')[0];
+    save();
+    render();
+}
+
+function goToday() {
+    state.selectedDate = todayISO();
+    save();
+    render();
 }
 
 function setMode(m) {
     state.mode = m;
-    document.getElementById('btnGym').classList.toggle('active', m === 'gym');
-    document.getElementById('btnHome').classList.toggle('active', m === 'home');
     save();
     render();
 }
@@ -596,57 +820,94 @@ function logEx(id) {
     }
     if (!state.logs[id]) state.logs[id] = [];
     state.logs[id].push({
-        ts: Date.now(),
-        date: new Date().toLocaleDateString('cs-CZ'),
+        iso: state.selectedDate,
+        ts: new Date(state.selectedDate + 'T12:00:00').getTime(),
         weight: w || '0',
         sets: s || '3',
         reps: r || '10-12'
     });
     save();
-    toast('✅ Uloženo do historie!');
+    toast('✅ Uloženo k ' + formatDateCZ(state.selectedDate));
+    render();
+}
+
+function deleteLog(exId, idx) {
+    if (!state.logs[exId]) return;
+    state.logs[exId].splice(idx, 1);
+    save();
     render();
 }
 
 function render() {
+    document.getElementById('datePicker').value = state.selectedDate;
+    document.getElementById('btnGym').classList.toggle('active', state.mode === 'gym');
+    document.getElementById('btnHome').classList.toggle('active', state.mode === 'home');
+
     const days = parseInt(document.getElementById('periodFilter').value, 10);
     const cutoff = Date.now() - days * 86400000;
-    const weekCutoff = Date.now() - 7 * 86400000;
 
-    let total = 0;
-    Object.values(state.logs).forEach(arr => {
-        arr.forEach(x => { if (x.ts >= cutoff) total++; });
+    let totalPeriod = 0;
+    const dayItems = [];
+
+    Object.entries(state.logs).forEach(([exId, arr]) => {
+        arr.forEach((item, idx) => {
+            if ((item.ts || 0) >= cutoff) totalPeriod++;
+            if (item.iso === state.selectedDate) {
+                dayItems.push({ exId, idx, ...item, name: getExerciseNameById(exId) });
+            }
+        });
     });
-    document.getElementById('totalCount').textContent = total + '×';
 
+    document.getElementById('totalCount').textContent = totalPeriod + '×';
+
+    // Přehled vybraného dne
+    const isToday = state.selectedDate === todayISO();
+    document.getElementById('daySummaryTitle').textContent = isToday
+        ? `Dnešní trénink (${formatDateCZ(state.selectedDate)})`
+        : `Trénink dne ${formatDateCZ(state.selectedDate)}`;
+    document.getElementById('daySummaryCount').textContent = `${dayItems.length} cviků`;
+
+    const sumList = document.getElementById('daySummaryList');
+    if (dayItems.length === 0) {
+        sumList.innerHTML = `<div style="font-size:0.82rem; color:var(--muted); padding-top:2px;">V tento den zatím nemáš zapsaný žádný cvik.</div>`;
+    } else {
+        sumList.innerHTML = dayItems.map(item => `
+            <div class="day-log-item">
+                <span class="day-log-name">${item.name}</span>
+                <span class="day-log-stats">${item.weight} kg • ${item.sets}× ${item.reps}
+                    <button class="del-log" onclick="deleteLog('${item.exId}', ${item.idx})" title="Smazat záznam">×</button>
+                </span>
+            </div>
+        `).join('');
+    }
+
+    // Záložky partií
     document.getElementById('splitTabs').innerHTML = splits.map(sp =>
         `<button class="split-btn ${state.split === sp.id ? 'active' : ''}" onclick="setSplit('${sp.id}')">${sp.label}</button>`
     ).join('');
 
+    // Seznam cviků
     const items = db[state.mode][state.split] || [];
     document.getElementById('exerciseList').innerHTML = items.map(ex => {
         const logs = state.logs[ex.id] || [];
-        const cnt = logs.filter(l => l.ts >= cutoff).length;
+        const cnt = logs.filter(l => (l.ts || 0) >= cutoff).length;
         const last = logs.length ? logs[logs.length - 1] : null;
-        const doneWeek = logs.some(l => l.ts >= weekCutoff);
+        const doneThisDay = logs.some(l => l.iso === state.selectedDate);
         const isRed = ['Biceps', 'Triceps', 'Břicho'].includes(ex.part);
-        const ytUrl = 'https://www.youtube.com/results?search_query=' + encodeURIComponent(ex.q);
 
         return `
-        <div class="card ${doneWeek ? 'done' : ''}">
-            <div class="card-header">
-                <div>
-                    <span class="badge ${isRed ? 'red' : ''}">${ex.part}</span>
+        <div class="card ${doneThisDay ? 'done-day' : ''}">
+            <div class="card-main">
+                <div class="card-text">
+                    <div class="badge-row">
+                        <span class="badge ${isRed ? 'red' : ''}">${ex.part}</span>
+                        <span class="count-pill">${cnt}× v období</span>
+                    </div>
                     <div class="ex-title">${ex.name}</div>
+                    <div class="ex-desc">${ex.desc}</div>
+                    <div class="ex-target">🎯 ${ex.target}</div>
                 </div>
-                <span class="count-pill">${cnt}× v období</span>
-            </div>
-            <div class="ex-desc">${ex.desc}</div>
-            <div class="tech-box">
-                <div class="tech-meta">
-                    <strong>🎯 Cíl: ${ex.target}</strong>
-                    Technika bez švihu v bedrech
-                </div>
-                <a class="video-btn" href="${ytUrl}" target="_blank" rel="noopener">▶ <span>Ukázka</span></a>
+                <div class="illus-box">${getIllustration(ex.icon)}</div>
             </div>
             <div class="log-grid">
                 <div class="field">
@@ -664,15 +925,13 @@ function render() {
                 <button class="save-btn" onclick="logEx('${ex.id}')">✓</button>
             </div>
             <div class="last-bar">
-                <span>${last ? `Poslední: <strong>${last.weight} kg</strong> • ${last.sets}× ${last.reps} (${last.date})` : 'Zatím neodehráno'}</span>
-                ${doneWeek ? '<span class="done-tag">✔ Tento týden</span>' : ''}
+                <span>${last ? `Poslední: <strong>${last.weight} kg</strong> • ${last.sets}× ${last.reps} (${formatDateCZ(last.iso)})` : 'Zatím neodehráno'}</span>
+                ${doneThisDay ? '<span class="done-tag">✔ Splněno</span>' : ''}
             </div>
         </div>`;
     }).join('');
 }
 
-document.getElementById('btnGym').classList.toggle('active', state.mode === 'gym');
-document.getElementById('btnHome').classList.toggle('active', state.mode === 'home');
 render();
 </script>
 </body>
